@@ -3,7 +3,9 @@
   "description": "Use Magic Patterns (magicpatterns.com) from Cursor: prototype ideas, generate UI inspiration, upload local UI, and integrate Magic Patterns designs into your codebase.",
   "version": "0.1.0",
   "author": {
-    "name": "Magic Patterns",
-    "url": "https://www.magicpatterns.com"
-  }
+    "name": "Magic Patterns"
+  },
+  "homepage": "https://www.magicpatterns.com",
+  "category": "design",
+  "tags": ["ui", "design", "magic-patterns", "react", "tailwind"]
 }
