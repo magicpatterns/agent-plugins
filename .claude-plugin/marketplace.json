@@ -9,7 +9,7 @@
     {
       "name": "magic-patterns",
       "source": "./claude-code/plugins/magic-patterns",
-      "description": "Use Magic Patterns from your coding agent: prototype, get inspiration, upload local UI, and integrate designs.",
+      "description": "Use Magic Patterns from your coding agent: connects the Magic Patterns MCP server.",
       "category": "design",
       "tags": [
         "ui",

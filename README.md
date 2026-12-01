@@ -1,14 +1,14 @@
 # Magic Patterns plugins
 
 Official [Magic Patterns](https://www.magicpatterns.com) plugins for **Claude Code**,
-**Cursor**, and **OpenAI Codex** — prototype ideas, generate UI inspiration, upload local
-UI, and integrate Magic Patterns designs straight from your coding agent. Each plugin
-bundles the Magic Patterns MCP server, so installing also wires up the connection.
+**Cursor**, and **OpenAI Codex**. Each plugin connects the Magic Patterns MCP server
+(`https://mcp.magicpatterns.com/mcp`) so your agent can create, edit, and read Magic
+Patterns designs. The plugins ship no skills.
 
 > **This repository is generated.** The source of truth is `agent-plugins/` in the Magic
-> Patterns monorepo — the skills are authored once there and the MCP endpoint lives in one
-> `mcp.json`. Every tree here is assembled by `agent-plugins/scripts/export-plugins.mjs`.
-> Don't edit files here; they're overwritten on the next export.
+> Patterns monorepo, and this README, both catalogs, and every plugin tree here are written
+> by `agent-plugins/scripts/export-plugins.mjs`. Don't edit them here; they're overwritten
+> on the next export.
 
 ## Layout
 
@@ -17,22 +17,13 @@ can review in isolation:
 
 ```
 .claude-plugin/marketplace.json        Claude Code catalog (must live at the repo root)
-claude-code/plugins/magic-patterns/    Claude Code plugin — manifest, skills/, .mcp.json
-cursor/                                Cursor plugin       — manifest, skills/, mcp.json
-codex/                                 Codex plugin        — manifest, skills/, .mcp.json
+.cursor-plugin/marketplace.json        Cursor catalog (must live at the repo root)
+claude-code/plugins/magic-patterns/    Claude Code plugin — manifest, .mcp.json
+cursor/                                Cursor plugin       — manifest, mcp.json
+codex/                                 Codex plugin        — manifest, .mcp.json
 ```
 
-All three ship the same four skills and the same MCP server
-(`https://mcp.magicpatterns.com/mcp`); only the per-tool packaging differs.
-
-## Skills
-
-| Skill | What it does |
-| --- | --- |
-| `prototype` | Prototype an idea in Magic Patterns, seeded from your local UI, then iterate into a live design. |
-| `inspiration` | Generate four parallel UI concepts for a screen/component and return a link to compare them. |
-| `upload-to-magic-patterns` | Upload local UI into Magic Patterns and return the editor link. |
-| `integrate-magic-patterns-design` | Adapt a Magic Patterns design into an existing codebase as production code. |
+All three connect the same MCP server; only the per-tool packaging differs.
 
 ## Install
 

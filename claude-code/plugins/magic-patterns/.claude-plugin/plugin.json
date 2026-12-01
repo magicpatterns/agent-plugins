@@ -1,7 +1,7 @@
 {
   "name": "magic-patterns",
-  "description": "Use Magic Patterns (magicpatterns.com) from your coding agent: prototype ideas, generate UI inspiration, upload local UI, and integrate Magic Patterns designs into your codebase.",
-  "version": "0.1.0",
+  "description": "Use Magic Patterns (magicpatterns.com) from your coding agent: connects the Magic Patterns MCP server so your agent can create, edit, and read Magic Patterns designs.",
+  "version": "0.2.0",
   "author": {
     "name": "Magic Patterns",
     "url": "https://www.magicpatterns.com"
